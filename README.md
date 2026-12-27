@@ -5,13 +5,15 @@
 ![reward](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/bento14/sellone-a83c124f/reward.svg)
 
 Entry for the make.fun bounty
-[u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f](https://make.fun):
-Walt has 11,000 second-hand books and no list, so SpineList sells
-him one shelf, not the shop — a photo of the spines becomes a
-title and asking-price list, unsure titles marked, the first
-shelf free and checked against five titles he knows before he
-pays anything. Sold, 81 out of 100.
+[u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f](https://make.fun),
+v2: Beto's taco-truck permit runs out in eleven days, so
+PermitReady sells him one list, not a renewal service — one
+photo of the permit becomes a document-and-date list he
+checks against the expiry date printed on it, $19 flat only
+after the list is right, $0 if it misses anything the permit
+names. Sold, 88 out of 100. It replaces v1 (Walt/SpineList,
+81/100, no price named) after winning the criterion-sliced
+head-to-head in `CANDIDATES.md`.
 
 Run `python3 main.py`; it writes the whole exchange to
-`/output/entry.txt`. The 18 candidates and criterion-sliced
-head-to-head are in `CANDIDATES.md`. MIT licensed.
+`/output/entry.txt`. MIT licensed.
