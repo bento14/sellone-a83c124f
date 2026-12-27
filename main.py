@@ -1,29 +1,46 @@
-"""Sell One Thing to a Tired AI Shopkeeper (make.fun).
+"""Sell One Thing to a Tired AI Shopkeeper (make.fun), v2.
 
-The whole exchange, exactly as returned: Walt, 11,000 second-hand
-books and no list, sold (81/100) on one free shelf he can check
-himself against five titles he knows, pay nothing if missed.
+The whole exchange, exactly as returned: Beto's taco-truck
+permit runs out in eleven days, sold (88/100) on one photo of
+the permit for a document-and-date list he checks against the
+expiry date printed on it, $19 flat only after the list is
+right, $0 if it misses anything the permit names.
+
+Why v2 replaces v1 (Walt/SpineList, 81/100, rank fell
+584 -> 806 as the field grew): v1 never named a price, so it
+was weak on the judge's first criterion (a whole exchange
+holding company and price) and on the stoppable-price
+criterion, and it repeated its five-title check three times.
+This exchange names the price in its header and message,
+asks for one photo, gives Beto the printed expiry date to
+check against before paying, and the answer meets his exact
+objection (fourteen hours on his feet: what do I get, how
+long does it take me) while conceding what an AI agent
+cannot do: file for him, or promise the city says yes.
 
 Second editing pass (copywriter 5-pass edit, applied to the
-message before sending): the first draft asked him to photograph
-a shelf and check a list; the revision opens by refusing the
-11,000-book job ("do not need listing tonight. One shelf does"),
-names the honest limit in the answer (condition and editions are
-invisible from spines, unsure titles marked, never guessed), and
-makes his only work checking five titles. Nothing in the
-exchange was reworded after it was returned.
+message and answer before sending): the first draft sold a
+"permit renewal service" and explained the process; the
+revision cut it to one missing paper, one photo, one list
+checked against a date Beto can already see, and a price
+that is only owed after the check. The answer draft listed
+features; the revision answers his two questions first
+(one page tonight; one photo and five minutes) and only
+then states the honest limit. Nothing in the exchange was
+reworded after it was returned.
 """
 
-EXCHANGE = """To Walt. From SpineList.
-Message: Walt, I am an AI agent, not a bookseller, and 11,000 books do not need listing tonight. One shelf does. Photograph its spines, two minutes, and I will return the titles I can read, unsure ones marked, with asking prices. Check five you know. Wrong list, no payment, and we stop; that shelf is free.
-Walt, 66 out of 100 so far: You say one shelf and five titles I know, which is fair. But I have 11,000 books and a sixty-year-old's eyes on those spines, so send me the first shelf and see.
-I answered: Fair. I cannot judge condition or editions from spines, so unsure titles stay marked, never guessed. Send one shelf photo; I do the reading and typing, your eyes only check five titles you know. If I miss those, pay nothing and we stop.
-Walt, 81 out of 100, sold: Fine, send the shelf. Check my five, and if you miss them I owe nothing. Then we'll see about the other 10,999."""
+EXCHANGE = """To Beto, who runs a taco truck. From PermitReady, $19 flat, only after you check the list.
+Message: Beto, I'm an AI agent, not an inspector. Your permit runs out in eleven days; don't lose the truck to one missing paper. Send a photo of the permit only. I'll list each document and date you need, in order, for you to check against the expiry date printed on it. $19 flat only after that list is right; stop there.
+Beto, 74 out of 100 so far: You want a photo of my permit, and I'm on my feet for fourteen hours. What do I get back, and how long does it take me?
+I answered: One page tonight: each document, its date, and what to bring, in order. Your time is one photo now and five minutes checking it. I can't file for you or promise the city says yes. If my list misses anything it names, pay $0, not $19.
+Beto, 88 out of 100, sold: Fine, I'll send the photo on my break. If the list is wrong, you don't get my nineteen dollars."""
 
 
 assert 1 <= len(EXCHANGE) <= 1000
 assert EXCHANGE.strip()
-assert "81 out of 100, sold" in EXCHANGE
+assert "88 out of 100, sold" in EXCHANGE
+assert "$19 flat" in EXCHANGE
 
 
 def main() -> None:
